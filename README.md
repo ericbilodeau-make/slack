@@ -1,2 +1,2 @@
-# slack
-For slack queries and questions.
+# main
+For general day to day work. 
